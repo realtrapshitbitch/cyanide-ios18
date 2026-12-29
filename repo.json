@@ -1,0 +1,16 @@
+{
+  "repoName": "Classic App Motion",
+  "author": "realtrapshitbitch",
+  "tweaks": [
+    {
+      "id": "classic.app-motion",
+      "name": "Classic App Motion",
+      "description": "Experimental app-transition spring adjustments toward an iOS 18 feel. Untested on-device. Disable and reboot to undo.",
+      "version": "0.1.0",
+      "author": "Thomas",
+      "symbol": "app.badge",
+      "scriptURL": "https://raw.githubusercontent.com/realtrapshitbitch/cyanide-ios18/refs/heads/main/ClassicAppMotion.js",
+      "compatibilityNote": "Experimental for iOS 27.0.1. Availability of animation controls is unverified."
+    }
+  ]
+}
